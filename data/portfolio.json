@@ -1,0 +1,88 @@
+{
+  "profile": {
+    "name": "Md. Zahidul Hasnain",
+    "title": "Senior Administrator, Network and System",
+    "organization": "Central Information Technology Services",
+    "institution": "Independent University, Bangladesh",
+    "role": "IT In-Charge of School of Business and Entrepreneurship (SBE)",
+    "experience": "18+ years",
+    "bio": "Md. Zahidul Hasnain is the Senior Administrator, Network and System in Central Information Technology Services at Independent University, Bangladesh and is the core member of the IUB Data Center Team. He is also the IT In-Charge of School of Business and Entrepreneurship (SBE). With over 18 years of professional experience at IUB as a skilled Network and System Administrator, he brings a wealth of expertise to his role. Prior to this, Mr. Hasnain spent two years as a System and Security Administrator across various organizations.",
+    "profilePicture": "https://iub.ac.bd/media-backend/media/zahid-bhai-34fae0ed-182d-4470-9eb7-dd3d7e36715c.png",
+    "resume": "/resume/resume.pdf"
+  },
+  "certifications": [
+    {
+      "id": "1",
+      "title": "Cisco Networking Academy - Certified Instructor",
+      "organization": "Cisco Networking Academy at IUB",
+      "year": "2022-2024",
+      "awards": [
+        "Instructor Excellence Advanced Level Award (2022)",
+        "Instructor Excellence Advanced Level Award (2023)",
+        "Instructor Excellence Expert Level Award (2024) - Top 10% globally"
+      ],
+      "image": ""
+    },
+    {
+      "id": "2",
+      "title": "Certified in Cybersecurity",
+      "organization": "International Information Systems Security Certification Consortium (ISC2)",
+      "year": "Current",
+      "awards": [],
+      "image": ""
+    },
+    {
+      "id": "3",
+      "title": "Information System Security Professional",
+      "organization": "ISC2",
+      "year": "Current",
+      "awards": [],
+      "image": ""
+    }
+  ],
+  "education": [
+    {
+      "id": "1",
+      "degree": "Adjunct Faculty",
+      "department": "Department of Computer Science and Engineering (CSE)",
+      "institution": "Independent University, Bangladesh",
+      "course": "Data Communication and Networking",
+      "duration": "3 years",
+      "image": ""
+    }
+  ],
+  "experience": [
+    {
+      "id": "1",
+      "position": "Senior Administrator, Network and System",
+      "organization": "Central Information Technology Services",
+      "institution": "Independent University, Bangladesh",
+      "duration": "18+ years",
+      "description": "Core member of the IUB Data Center Team. IT In-Charge of School of Business and Entrepreneurship (SBE). Skilled Network and System Administrator with extensive expertise in managing complex IT infrastructure.",
+      "image": "https://iub.ac.bd/media-backend/media/zahid-bhai-34fae0ed-182d-4470-9eb7-dd3d7e36715c.png"
+    },
+    {
+      "id": "2",
+      "position": "System and Security Administrator",
+      "organization": "Various Organizations",
+      "institution": "",
+      "duration": "2 years",
+      "description": "Prior experience as System and Security Administrator across various organizations.",
+      "image": ""
+    }
+  ],
+  "skills": [
+    "Network Administration",
+    "System Administration",
+    "Cybersecurity",
+    "Data Center Management",
+    "Network Security",
+    "IT Infrastructure Management"
+  ],
+  "contact": {
+    "email": "ipzahid@iub.edu.bd",
+    "linkedin": "https://bd.linkedin.com/in/mzhasnain",
+    "phone": ""
+  },
+  "gallery": []
+}

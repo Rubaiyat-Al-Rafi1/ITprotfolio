@@ -1,0 +1,131 @@
+================================================================================
+  DEPLOYMENT UPLOAD CHECKLIST - IT Administrator Portfolio
+================================================================================
+
+✅ FILES TO UPLOAD TO YOUR SERVER:
+================================================================================
+
+📁 FOLDERS (Upload entire folders):
+  ✅ .next/                    - Build output (MUST upload this!)
+  ✅ public/                   - Static files folder
+     └── resume/               - Resume uploads directory
+  ✅ pages/                    - All page files
+     ├── api/                  - API routes
+     ├── admin/                - Admin panel
+     └── index.tsx              - Main portfolio page
+  ✅ lib/                      - Library files (auth.ts, data.ts)
+  ✅ styles/                   - CSS styles
+  ✅ data/                     - Data directory
+     └── portfolio.json        - Your portfolio data (IMPORTANT!)
+
+📄 FILES (Upload these individual files):
+  ✅ package.json              - Dependencies list
+  ✅ package-lock.json         - Lock file
+  ✅ next.config.js            - Next.js configuration
+  ✅ tsconfig.json             - TypeScript configuration
+  ✅ tailwind.config.js        - Tailwind CSS config
+  ✅ postcss.config.js         - PostCSS config
+  ✅ ecosystem.config.js      - PM2 config (optional but recommended)
+  ✅ server.js                 - Custom server (optional)
+
+❌ DO NOT UPLOAD:
+  ❌ node_modules/             - Install on server instead
+  ❌ .git/                     - Git repository (unless using Git)
+  ❌ .env.local                - Create manually on server
+  ❌ *.log                     - Log files
+  ❌ .DS_Store                 - Mac system files
+
+================================================================================
+  QUICK DEPLOYMENT STEPS
+================================================================================
+
+1. BUILD PROJECT (Already done ✅)
+   Command: npm run build
+   Result: .next/ folder created
+
+2. CREATE .env.local ON SERVER
+   Contents:
+   JWT_SECRET=your-secret-key-here
+   ADMIN_PASSWORD=your-password-here
+   NODE_ENV=production
+   PORT=3000
+
+3. UPLOAD FILES to /var/www/portfolio (or your server path)
+
+4. ON SERVER, RUN:
+   cd /var/www/portfolio
+   npm install --production
+   npm run build (if not already built)
+   pm2 start npm --name "portfolio" -- start
+
+5. CONFIGURE NGINX/APACHE reverse proxy to port 3000
+
+================================================================================
+  MINIMUM REQUIRED FILES FOR DEPLOYMENT
+================================================================================
+
+If you need to minimize upload size, upload ONLY:
+
+1. Source files:
+   - pages/
+   - lib/
+   - styles/
+   - public/
+
+2. Config files:
+   - package.json
+   - package-lock.json
+   - next.config.js
+   - tsconfig.json
+   - tailwind.config.js
+   - postcss.config.js
+
+3. Data:
+   - data/portfolio.json
+
+4. Then on server:
+   - npm install --production
+   - npm run build (creates .next/)
+   - npm start
+
+================================================================================
+  FILE SIZES (Approximate)
+================================================================================
+
+.next/              ~5-10 MB (after build)
+node_modules/       ~150-200 MB (install on server)
+pages/              ~50 KB
+lib/                ~10 KB
+public/             Varies (depends on resume size)
+data/               ~5-10 KB
+
+Total upload size:  ~10-15 MB (without node_modules)
+
+================================================================================
+  AFTER UPLOAD - SERVER COMMANDS
+================================================================================
+
+# Navigate to project
+cd /var/www/portfolio
+
+# Install dependencies
+npm install --production
+
+# Build (if not already built)
+npm run build
+
+# Create .env.local
+nano .env.local
+# Add your environment variables
+
+# Start with PM2
+pm2 start npm --name "portfolio" -- start
+pm2 save
+pm2 startup
+
+# Check status
+pm2 list
+pm2 logs portfolio
+
+================================================================================
+
